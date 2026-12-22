@@ -16,7 +16,8 @@ nav{display:flex;gap:10px;flex-wrap:wrap;padding-top:18px}
 :root[data-theme="light"] .card:hover{background:#ffffffa8;color:var(--ink)}
 :root[data-theme="light"] dialog{background:#f9faff;color:var(--ink);border-color:#191b2b30}
 :root[data-theme="light"] #embers{opacity:.35}
-header{display:flex;flex-direction:column;justify-content:flex-start;gap:22px;padding:32px 0 24px}
+header{display:flex;flex-direction:column;justify-content:flex-start;gap:22px;padding:32px 0 0}
+header+.lead{margin-top:24px}
 h1{font-size:clamp(3.2rem,14vw,10rem);line-height:.9;letter-spacing:-.04em}
 h1 span{display:block;overflow:hidden;padding-bottom:.08em}
 h1 b{display:block;animation:up 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,1.2s)}
@@ -85,7 +86,7 @@ nav{gap:8px;padding-top:14px}
 nav .btn,nav button{padding:7px 12px;font-size:15px}
 .hero-actions{gap:10px}
 .chip{display:none}
-header{gap:18px;padding-bottom:24px}
+header{gap:18px}
 h1{font-size:clamp(2.8rem,13vw,5.5rem)}
 .role{font-size:clamp(1.15rem,4.8vw,1.5rem)}
 h2{font-size:clamp(2rem,8vw,3rem);margin:72px 0 20px}
