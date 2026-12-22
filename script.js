@@ -3,6 +3,9 @@ const themeToggle=document.getElementById('theme-toggle'),themeIcon=document.get
 const setTheme=theme=>{const light=theme==='light';document.documentElement.dataset.theme=theme;themeIcon.textContent=light?'☾':'☀';themeLabel.textContent=light?'Dark mode':'Light mode';themeToggle.setAttribute('aria-label',`Switch to ${light?'dark':'light'} mode`);localStorage.setItem('portfolio-theme',theme)};
 setTheme(localStorage.getItem('portfolio-theme')==='light'?'light':'dark');
 themeToggle.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+const fullscreenToggle=document.getElementById('case-fullscreen');
+fullscreenToggle.addEventListener('click',()=>{const active=dlg.classList.toggle('fullscreen');fullscreenToggle.setAttribute('aria-pressed',String(active));fullscreenToggle.textContent=active?'Exit full screen':'Full screen'});
+dlg.addEventListener('close',()=>{dlg.classList.remove('fullscreen');fullscreenToggle.setAttribute('aria-pressed','false');fullscreenToggle.textContent='Full screen'});
 if(!calm){
 const canvas=document.getElementById('embers'),ctx=canvas.getContext('2d'),particles=[];
 let w=0,h=0;
