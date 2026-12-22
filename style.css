@@ -113,7 +113,7 @@ dialog{max-height:90svh;overflow:auto;padding:22px}
 }
 @media(max-width:430px){
 .w{padding:0 14px}
-header{min-height:calc(85vh - 102px);min-height:calc(85svh - 102px)}
+header{min-height:0}
 .company-heading{gap:10px}
 .company-logo{width:40px;height:40px;flex-basis:40px}
 .company-heading h3{min-width:0;font-size:1.05rem;overflow-wrap:anywhere}
