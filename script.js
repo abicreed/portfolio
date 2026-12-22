@@ -61,8 +61,62 @@ const caseDetails={
 'Team KP Oli Cabinet':{brief:'Show the ministers and members of the KP Oli cabinet.',role:'Organized the names and designed the infographic.',tools:'Adobe Photoshop, Illustrator.',result:'A structured visual reference for social media.'},
 'Breast Cancer Awareness':{brief:'Share breast cancer prevention and awareness information.',role:'Designed the awareness graphic and information layout.',tools:'Adobe Photoshop, Illustrator.',result:'Health guidance presented in an accessible social graphic.'},
 'Gen Z Movement Leaders':{brief:'Introduce key figures associated with the Gen Z movement.',role:'Designed the editorial infographic and portrait layout.',tools:'Adobe Photoshop, Illustrator.',result:'A visual overview for social media audiences.'},
-'Cleavage: Fashion or Rebellion?':{brief:'Explore the question of cleavage as fashion or rebellion.',role:'Designed the fashion commentary graphic.',tools:'Adobe Photoshop, Illustrator.',result:'A discussion prompt presented as a social graphic.'}
+'Cleavage: Fashion or Rebellion?':{brief:'Explore the question of cleavage as fashion or rebellion.',role:'Designed the fashion commentary graphic.',tools:'Adobe Photoshop, Illustrator.',result:'A discussion prompt presented as a social graphic.'},
+'Kanxa Banner':{brief:'Create a promotional web banner for Kanxa.',role:'Designed the banner composition and typography.',tools:'Adobe Photoshop, Illustrator.',result:'A cinematic banner for online promotion.'},
+'Kun Geet Suna Hota Banner':{brief:'Promote Kun Geet Suna Hota with a story-focused banner.',role:'Designed the collage and arranged the featured scenes.',tools:'Adobe Photoshop, Illustrator.',result:'A multi-image banner for the production.'},
+'Natak Banner':{brief:'Present a family story in a theatre banner.',role:'Designed the visual composition and headline treatment.',tools:'Adobe Photoshop, Illustrator.',result:'A dramatic promotional banner.'},
+'Cinema Banner':{brief:'Create a cinema banner featuring a dramatic portrait.',role:'Designed the portrait-led layout and title graphics.',tools:'Adobe Photoshop, Illustrator.',result:'A cinematic banner for digital promotion.'},
+'Jaar Banner':{brief:'Promote the film Jaar with a cinema banner.',role:'Designed the image and text composition.',tools:'Adobe Photoshop, Illustrator.',result:'A film banner for online audiences.'},
+'Jaari 2 Banner':{brief:'Promote Jaari 2 with a feature and interview banner.',role:'Arranged the portraits and designed the headline.',tools:'Adobe Photoshop, Illustrator.',result:'A promotional banner highlighting Jaari 2.'},
+'Public Debt Banner':{brief:'Visualize public debt figures in a banner.',role:'Organized the figures and designed the infographic layout.',tools:'Adobe Photoshop, Illustrator.',result:'Public debt data presented as a clear visual.'},
+'Prasant Banner':{brief:'Create a portrait-led banner featuring Prasant.',role:'Designed the portrait composition and title treatment.',tools:'Adobe Photoshop, Illustrator.',result:'A bold editorial banner for online use.'},
+'Sap Dil Nai Khola Ra Banner':{brief:'Promote Sap Dil Nai Khola Ra with a sub-banner.',role:'Designed the portrait-led layout and headline.',tools:'Adobe Photoshop, Illustrator.',result:'A dramatic banner for the production.'},
+'Health Awareness Banner':{brief:'Create a health-awareness banner about urinary leakage and available treatment.',role:'Designed the health information layout and visuals.',tools:'Adobe Photoshop, Illustrator.',result:'A clear, approachable health-awareness banner.'},
+'Five Habits That Can Harm Health':{brief:'Present five habits that may affect health in a social infographic.',role:'Organized the tips and designed the illustrated layout.',tools:'Adobe Photoshop, Illustrator.',result:'Health information presented as a scannable social post.'},
+'Breathing Difficulty Social Post':{brief:'Create a portrait-led social post about breathing difficulty.',role:'Designed the portrait and quote layout.',tools:'Adobe Photoshop, Illustrator.',result:'A personal health story presented for social media.'},
+'Buddha Awareness Post':{brief:'Share a message about Buddha and opposition to animal sacrifice.',role:'Designed the illustrated post and arranged its text.',tools:'Adobe Photoshop, Illustrator.',result:'A social graphic presenting a message of non-violence.'},
+'Cinema Commentary Post':{brief:'Present a cinema-related commentary as a social post.',role:'Designed the portrait-led layout and text treatment.',tools:'Adobe Photoshop, Illustrator.',result:'A dramatic social post for cinema audiences.'},
+'Film Review Discussion':{brief:'Create a social post about film reviews and media.',role:'Designed the interview-style visual and text layout.',tools:'Adobe Photoshop, Illustrator.',result:'A film discussion presented as a social graphic.'},
+'Snake Safety Tips':{brief:'Present snake-safety and response tips in an infographic.',role:'Organized the guidance and designed the illustrated layout.',tools:'Adobe Photoshop, Illustrator.',result:'Snake-safety information presented in a scannable format.'},
+'Jasbire Tea Packaging':{brief:'Create product artwork for Jasbire tea.',role:'Designed the tea packaging and promotional composition.',tools:'Adobe Photoshop, Illustrator.',result:'A branded product visual for tea.'},
+'Niti Shah Social Feature':{brief:'Create a portrait-led social feature for Niti Shah.',role:'Designed the portrait and quote composition.',tools:'Adobe Photoshop, Illustrator.',result:'A personality-focused social graphic.'},
+'Luna Luintel Miss Nepal Feature':{brief:'Create a social feature about Luna Luintel and Miss Nepal World 2025.',role:'Designed the pageant-themed portrait and editorial layout.',tools:'Adobe Photoshop, Illustrator.',result:'A profile feature for social media.'}
 };
+[
+['Kanxa Banner','#ffc53d','#4655ff','web banner/BANNER KANXA.jpg','2/1','Promotional web banner for Kanxa'],
+['Kun Geet Suna Hota Banner','#7b2ff7','#22c1c3','web banner/BANNER KUN GEET SUNA HOTA.jpg','2/1','Promotional collage banner for Kun Geet Suna Hota'],
+['Natak Banner','#ff8a3d','#ffc53d','web banner/banner natak.jpg','2/1','Theatre banner about a family story'],
+['Cinema Banner','#4655ff','#22c1c3','web banner/cenima banner.jpg','2/1','Cinema banner featuring a dramatic portrait'],
+['Jaar Banner','#00b7ff','#ff6f91','web banner/jaar.jpg','2/1','Cinema banner for Jaar'],
+['Jaari 2 Banner','#ff3d77','#ffc53d','web banner/jaari 2.jpg','2/1','Promotional banner for Jaari 2'],
+['Public Debt Banner','#dc202c','#4c111b','web banner/loan_1248.jpg','2/1','Infographic banner showing public debt figures'],
+['Prasant Banner','#4655ff','#22c1c3','web banner/prasant_.jpg','1365/768','Portrait banner featuring Prasant'],
+['Sap Dil Nai Khola Ra Banner','#7b2ff7','#22c1c3','web banner/sap dil nai khola ra 01 sub banner.jpg','9/5','Promotional banner for Sap Dil Nai Khola Ra'],
+['Health Awareness Banner','#ff8a3d','#ffc53d','web banner/हाँस्दा र खोक्दा पिसाब चुहिन्छ  main banner.jpg','2/1','Health-awareness banner about urine leakage when laughing or coughing']
+].forEach(([t,a,b,image,ratio,alt])=>{
+const d=document.createElement('div');d.className='r';d.dataset.c='web-banner';
+const content=`<div class="shot image-shot" style="--c1:${a};--c2:${b};--shot-ratio:${ratio}"><img src="${image}" alt="${alt}"></div><strong>${t}</strong><span>View case study</span>`;
+d.innerHTML=`<button class="card">${content}</button>`;
+d.firstChild.onclick=()=>{document.getElementById('ct').textContent=t;const details=caseDetails[t];document.getElementById('case-brief').textContent=details.brief;document.getElementById('case-role').textContent=details.role;document.getElementById('case-tools').textContent=details.tools;document.getElementById('case-result').textContent=details.result;const s=dlg.querySelector('.shot');s.style.setProperty('--c1',a);s.style.setProperty('--c2',b);s.classList.add('image-shot');s.style.setProperty('--shot-ratio',ratio);s.innerHTML=`<img src="${image}" alt="${alt}">`;dlg.showModal()};
+document.getElementById('grid').insertBefore(d,document.querySelector('#grid [data-c="infographics"]'))
+});
+[
+['Five Habits That Can Harm Health','#4655ff','#22c1c3','social/५ बानी,  जसले शरीरलाई बिमार पार्न सक्छ.jpg','1224/1407','Infographic listing five habits that may affect health'],
+['Breathing Difficulty Social Post','#7b2ff7','#22c1c3','social/bikash stha.jpg','1224/1407','Portrait-led social post about breathing difficulty'],
+['Buddha Awareness Post','#ff8a3d','#ffc53d','social/buddha.jpg','1224/1407','Social post featuring Buddha and a message of non-violence'],
+['Cinema Commentary Post','#ff3d77','#4655ff',"social/cenima post FB'.jpg",'1224/1407','Cinema-themed social post with a portrait and commentary'],
+['Film Review Discussion','#00b7ff','#ff6f91','social/film review_.jpg','1224/1407','Social post about film reviews and media'],
+['Snake Safety Tips','#00b7ff','#ffc53d','social/snake (2).jpg','1224/1407','Infographic with snake-safety tips'],
+['Jasbire Tea Packaging','#4655ff','#22c1c3','social/tea packing.jpg','1224/1407','Jasbire tea product and packaging design'],
+['Niti Shah Social Feature','#ff6f91','#ffc53d','social/नीति शाह.jpg','1224/1407','Portrait-led social feature about Niti Shah'],
+['Luna Luintel Miss Nepal Feature','#dc202c','#4c111b','social/लुना लुइँटेल miss nepal.jpg','1224/1407','Social feature about Luna Luintel and Miss Nepal World 2025']
+].forEach(([t,a,b,image,ratio,alt])=>{
+const d=document.createElement('div');d.className='r';d.dataset.c='social';
+const content=`<div class="shot image-shot" style="--c1:${a};--c2:${b};--shot-ratio:${ratio}"><img src="${image}" alt="${alt}"></div><strong>${t}</strong><span>View case study</span>`;
+d.innerHTML=`<button class="card">${content}</button>`;
+d.firstChild.onclick=()=>{document.getElementById('ct').textContent=t;const details=caseDetails[t];document.getElementById('case-brief').textContent=details.brief;document.getElementById('case-role').textContent=details.role;document.getElementById('case-tools').textContent=details.tools;document.getElementById('case-result').textContent=details.result;const s=dlg.querySelector('.shot');s.style.setProperty('--c1',a);s.style.setProperty('--c2',b);s.classList.add('image-shot');s.style.setProperty('--shot-ratio',ratio);s.innerHTML=`<img src="${image}" alt="${alt}">`;dlg.showModal()};
+document.getElementById('grid').append(d)
+});
 $('[data-f]').forEach(b=>b.onclick=()=>{$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('[data-c]').forEach(c=>c.hidden=b.dataset.f!=='all'&&!c.dataset.c.split(/\s+/).includes(b.dataset.f))});
 if(!calm&&'IntersectionObserver'in window){
 document.documentElement.classList.add('js');
