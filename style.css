@@ -41,6 +41,10 @@ h3{line-height:1.3;margin-top:14px}.company-heading{display:flex;align-items:cen
 .js .software-grid.in .software-item{animation:software-enter .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--delay,0ms)}
 @keyframes software-enter{from{opacity:0;translate:0 14px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{display:inline-flex;align-items:center;gap:8px;perspective:500px}
+.filter-icon{display:inline-flex;width:18px;height:18px;align-items:center;justify-content:center;transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(1px 2px 0 #0005)}
+.filter-icon svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.filters button:hover .filter-icon,.filters button[aria-pressed=true] .filter-icon{transform:rotateX(18deg) rotateY(-16deg) translateZ(4px)}
 .grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
 .card{display:block;width:100%;text-align:left;text-decoration:none;border-radius:24px;padding:12px 12px 20px;transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s}
 .card:hover{background:#ffffff1c;color:var(--ink)}
