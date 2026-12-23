@@ -81,8 +81,11 @@ dialog#case.fullscreen .dialog-toolbar{position:absolute;top:16px;right:32px;z-i
 dialog#case.fullscreen .shot{position:absolute;inset:0;height:100%;aspect-ratio:auto;border-radius:0}
 dialog#case.fullscreen .shot img,dialog#case.fullscreen .shot video{object-fit:contain}
 dialog#case.fullscreen h3,dialog#case.fullscreen p{display:none}
+dialog#case.fullscreen .case-category{display:none}
 .dialog-toolbar{display:flex;justify-content:flex-end;gap:10px;margin-bottom:16px}
 .dialog-toolbar form{margin:0}
+.case-category{display:table;margin-top:16px;padding:2px 9px;border:1px solid #ffffff30;border-radius:4px;background:#ffffff0c;color:var(--y);font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+:root[data-theme="light"] .case-category{border-color:#191b2b30;background:#191b2b08}
 dialog::backdrop{background:#000b;backdrop-filter:blur(8px)}
 @keyframes pop{from{opacity:0;scale:.92}}
 #load{position:fixed;inset:0;z-index:9;background:var(--bg);display:grid;place-items:center;font-size:18vw;font-weight:800;transition:translate .7s cubic-bezier(.8,0,.2,1)}
