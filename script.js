@@ -72,7 +72,7 @@ const caseDetails={
 'Jaari 2 Banner':{brief:'Promote Jaari 2 with a feature and interview banner.',role:'Arranged the portraits and designed the headline.',tools:'Adobe Photoshop, Illustrator.',result:'A promotional banner highlighting Jaari 2.'},
 'Public Debt Banner':{brief:'Visualize public debt figures in a banner.',role:'Organized the figures and designed the infographic layout.',tools:'Adobe Photoshop, Illustrator.',result:'Public debt data presented as a clear visual.'},
 'Prasant Banner':{brief:'Create a portrait-led banner featuring Prasant.',role:'Designed the portrait composition and title treatment.',tools:'Adobe Photoshop, Illustrator.',result:'A bold editorial banner for online use.'},
-'Sap Dil Nai Khola Ra Banner':{brief:'Promote Sap Dil Nai Khola Ra with a sub-banner.',role:'Designed the portrait-led layout and headline.',tools:'Adobe Photoshop, Illustrator.',result:'A dramatic banner for the production.'},
+'Dil Nai Khola Ra Banner':{brief:'Promote Dil Nai Khola Ra with a sub-banner.',role:'Designed the portrait-led layout and headline.',tools:'Adobe Photoshop, Illustrator.',result:'A dramatic banner for the production.'},
 'Health Awareness Banner':{brief:'Create a health-awareness banner about urinary leakage and available treatment.',role:'Designed the health information layout and visuals.',tools:'Adobe Photoshop, Illustrator.',result:'A clear, approachable health-awareness banner.'},
 'Five Habits That Can Harm Health':{brief:'Present five habits that may affect health in a social infographic.',role:'Organized the tips and designed the illustrated layout.',tools:'Adobe Photoshop, Illustrator.',result:'Health information presented as a scannable social post.'},
 'Breathing Difficulty Social Post':{brief:'Create a portrait-led social post about breathing difficulty.',role:'Designed the portrait and quote layout.',tools:'Adobe Photoshop, Illustrator.',result:'A personal health story presented for social media.'},
@@ -93,7 +93,7 @@ const caseDetails={
 ['Jaari 2 Banner','#ff3d77','#ffc53d','web banner/jaari 2.jpg','2/1','Promotional banner for Jaari 2'],
 ['Public Debt Banner','#dc202c','#4c111b','web banner/loan_1248.jpg','2/1','Infographic banner showing public debt figures'],
 ['Prasant Banner','#4655ff','#22c1c3','web banner/prasant_.jpg','1365/768','Portrait banner featuring Prasant'],
-['Sap Dil Nai Khola Ra Banner','#7b2ff7','#22c1c3','web banner/sap dil nai khola ra 01 sub banner.jpg','9/5','Promotional banner for Sap Dil Nai Khola Ra'],
+['Dil Nai Khola Ra Banner','#7b2ff7','#22c1c3','web banner/sap dil nai khola ra 01 sub banner.jpg','9/5','Promotional banner for Dil Nai Khola Ra'],
 ['Health Awareness Banner','#ff8a3d','#ffc53d','web banner/हाँस्दा र खोक्दा पिसाब चुहिन्छ  main banner.jpg','2/1','Health-awareness banner about urine leakage when laughing or coughing']
 ].forEach(([t,a,b,image,ratio,alt])=>{
 const d=document.createElement('div');d.className='r';d.dataset.c='web-banner';
