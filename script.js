@@ -144,7 +144,8 @@ if(!calm&&'IntersectionObserver'in window){
 document.documentElement.classList.add('js');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));
 $('.r').forEach(e=>io.observe(e));
-addEventListener('scroll',()=>document.body.style.setProperty('--s',scrollY*.15+'px'),{passive:true});
+const updateScrollProgress=()=>{const maxScroll=document.documentElement.scrollHeight-innerHeight,progress=maxScroll>0?Math.min(scrollY/maxScroll,1):0;document.documentElement.style.setProperty('--scroll-progress',progress);document.body.style.setProperty('--s',scrollY*.15+'px')};
+addEventListener('scroll',updateScrollProgress,{passive:true});updateScrollProgress();
 const l=document.createElement('div');l.id='load';document.body.append(l);let n=0;
 const t=setInterval(()=>{n=Math.min(n+4,100);l.textContent=n+'%';if(n===100){clearInterval(t);l.style.translate='0 -100%';setTimeout(()=>l.remove(),800)}},30);
 if(matchMedia('(pointer:fine)').matches){
