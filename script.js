@@ -5,6 +5,20 @@ const themeToggle=document.getElementById('theme-toggle'),themeIcon=document.get
 const setTheme=theme=>{const light=theme==='light';document.documentElement.dataset.theme=theme;themeIcon.textContent=light?'☾':'☀';themeLabel.textContent=light?'Dark mode':'Light mode';themeToggle.setAttribute('aria-label',`Switch to ${light?'dark':'light'} mode`);localStorage.setItem('portfolio-theme',theme)};
 setTheme(localStorage.getItem('portfolio-theme')==='light'?'light':'dark');
 themeToggle.addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+const updateScrollProgress=()=>{const maxScroll=document.documentElement.scrollHeight-innerHeight,progress=maxScroll>0?Math.max(0,Math.min(scrollY/maxScroll,1)):0;document.documentElement.style.setProperty('--scroll-progress',progress);if(!calm)document.body.style.setProperty('--s',scrollY*.15+'px')};
+addEventListener('scroll',updateScrollProgress,{passive:true});updateScrollProgress();
+const sliderText=document.getElementById('text-slider-copy');
+if(!calm&&sliderText){
+const phrases=['Brand identities with a point of view.','Motion that brings stories to life.','Visuals made to connect with audiences.'];
+let phraseIndex=0;
+setInterval(()=>{
+sliderText.classList.add('is-leaving');
+setTimeout(()=>{
+phraseIndex=(phraseIndex+1)%phrases.length;sliderText.textContent=phrases[phraseIndex];sliderText.classList.remove('is-leaving');sliderText.classList.add('is-entering');
+setTimeout(()=>sliderText.classList.remove('is-entering'),400);
+},200);
+},3600);
+}
 const fullscreenToggle=document.getElementById('case-fullscreen');
 fullscreenToggle.addEventListener('click',()=>{const active=dlg.classList.toggle('fullscreen');fullscreenToggle.setAttribute('aria-pressed',String(active));fullscreenToggle.textContent=active?'Exit full screen':'Full screen'});
 dlg.addEventListener('close',()=>{dlg.classList.remove('fullscreen');fullscreenToggle.setAttribute('aria-pressed','false');fullscreenToggle.textContent='Full screen'});
@@ -144,8 +158,6 @@ if(!calm&&'IntersectionObserver'in window){
 document.documentElement.classList.add('js');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));
 $('.r').forEach(e=>io.observe(e));
-const updateScrollProgress=()=>{const maxScroll=document.documentElement.scrollHeight-innerHeight,progress=maxScroll>0?Math.min(scrollY/maxScroll,1):0;document.documentElement.style.setProperty('--scroll-progress',progress);document.body.style.setProperty('--s',scrollY*.15+'px')};
-addEventListener('scroll',updateScrollProgress,{passive:true});updateScrollProgress();
 const l=document.createElement('div');l.id='load';document.body.append(l);let n=0;
 const t=setInterval(()=>{n=Math.min(n+4,100);l.textContent=n+'%';if(n===100){clearInterval(t);l.style.translate='0 -100%';setTimeout(()=>l.remove(),800)}},30);
 if(matchMedia('(pointer:fine)').matches){

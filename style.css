@@ -28,6 +28,13 @@ h1 span+span b{--d:1.35s;background:linear-gradient(90deg,var(--y),var(--p),#8d9
 @keyframes up{from{translate:0 110%}}@keyframes flow{to{background-position:200%}}
 .role{font-size:clamp(1.3rem,3vw,2rem)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.text-slider{display:flex;align-items:center;gap:10px;min-height:1.8em;margin:36px 0 0;color:var(--y);font-size:clamp(1rem,2vw,1.3rem);font-weight:800}
+.text-slider-mark{color:var(--p);font-size:.9em}
+#work{margin-top:56px}
+#text-slider-copy{display:inline-block;transition:opacity .2s,transform .2s}
+#text-slider-copy.is-leaving{opacity:0;transform:translateY(-8px)}
+#text-slider-copy.is-entering{animation:text-slide-in .35s ease both}
+@keyframes text-slide-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 .chip{position:absolute;right:20px;top:22%;border:1px solid #ffffff30;background:#ffffff10;border-radius:18px;padding:12px 18px;animation:float 5s ease-in-out infinite alternate}
 .chip+.chip{top:72%;right:12%;animation-delay:-2.5s}
 @keyframes float{to{translate:0 -24px;rotate:4deg}}
